@@ -1,0 +1,11 @@
+[
+  { "type": "video", "src": "./archive/v/skate-zoo-1.mp4", "caption": "zoo york, mixtape" },
+  { "type": "video", "src": "./archive/v/popkill.mp4", "caption": "popkill, oh god why" },
+  { "type": "video", "src": "./archive/v/skate-supreme-1.mp4", "caption": "supreme, nyc 95" },
+  { "type": "video", "src": "./archive/v/battle-city.mp4", "caption": "battle city" },
+  { "type": "video", "src": "./archive/v/skate-zoo-2.mp4", "caption": "times square" },
+  { "type": "video", "src": "./archive/v/evangelion.mp4", "caption": "evangelion" },
+  { "type": "video", "src": "./archive/v/skate-supreme-2.mp4", "caption": "a love supreme" },
+  { "type": "video", "src": "./archive/v/windows-xp.mp4", "caption": "the living room pc" },
+  { "type": "video", "src": "./archive/v/skate-zoo-3.mp4", "caption": "zoo york, 98" }
+]

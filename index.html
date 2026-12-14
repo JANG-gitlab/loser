@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>retardead / Loser</title>
+  <link rel="icon" href="data:,">
+  <meta name="description" content="Loser, retardead feat. dead77v. A scrappy site made to listen to it.">
+  <link rel="preload" href="./fonts/iknowaghost.ttf" as="font" type="font/ttf" crossorigin>
+  <script>history.scrollRestoration = 'manual';</script>
+  <script type="module" crossorigin src="./assets/index-CzI3pUuG.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/vendor-B39UqKqC.js">
+  <link rel="stylesheet" crossorigin href="./assets/vendor-Ca_2tKAP.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-D_P6gg3K.css">
+</head>
+<body class="locked">
+  <svg class="defs" width="0" height="0" aria-hidden="true">
+    <defs>
+      <filter id="chalk" x="-4%" y="-4%" width="108%" height="108%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="2.2" result="d"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="m"/>
+        <feComposite in="d" in2="m" operator="in"/>
+      </filter>
+      <filter id="chalk-text" x="-2%" y="-4%" width="104%" height="108%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="5" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.2" result="d"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -1.4 1.5" result="m"/>
+        <feComposite in="d" in2="m" operator="in"/>
+      </filter>
+      <filter id="boil" x="-4%" y="-4%" width="108%" height="108%">
+        <feTurbulence id="boil-noise" type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="1" result="n"/>
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/>
+        <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.2 1.55" result="m"/>
+        <feComposite in="d" in2="m" operator="in"/>
+      </filter>
+    </defs>
+  </svg>
+
+  <canvas id="paper"></canvas>
+  <div id="yt"></div>
+
+  <main>
+    <div id="ink" aria-hidden="true"></div>
+    <section id="hero" data-effort="0">
+      <div id="pochette" role="img" aria-label="Loser cover art, a face drawn in white chalk on black"></div>
+      <button id="play" type="button" aria-label="Play the song"></button>
+      <div class="advisory later" hidden aria-label="Parental Advisory, Explicit Content" data-scribble="box">
+        <span>PARENTAL</span>
+        <span class="band" data-scribble="fill">ADVISORY</span>
+        <span>EXPLICIT CONTENT</span>
+      </div>
+      <div class="hero-title later" hidden>
+        <h1 data-write>LOSER</h1>
+        <p data-write>retardead feat. dead77v</p>
+      </div>
+    </section>
+
+    <section id="info" data-effort="1">
+      <article class="journal beat" data-scribble="box">
+        <p class="date" data-scribble="circle">feb 12, 2025</p>
+        <h2 data-write data-scribble="underline">Loser</h2>
+        <p data-write>retardead drops Loser with dead77v. 1 minute 36. Four lines on loop, repeated until they wear out, then it all <span data-scribble="strike">explodes</span> <span class="fix">spills over</span>.</p>
+        <p data-write>"I know I'm not attractive." He says it like copying lines in detention, over and over. Not <span data-scribble="strike">sad</span> <span class="fix">tired</span>.</p>
+        <p data-write>The lyrics are violent and I'm not going to pretend otherwise. What I keep is the rest: the bedroom, the TV left on too late, the notebook scribbled over during a class that never ends.</p>
+        <p data-write>If you've got real info on him, it's worth more than my <span data-scribble="strike">site</span> <span class="fix">draft</span>.</p>
+      </article>
+      <dl class="fiche">
+        <div><dt>title</dt><dd data-scribble="underline">Loser</dd></div>
+        <div><dt>artist</dt><dd data-scribble="underline">retardead</dd></div>
+        <div><dt>with</dt><dd>dead77v</dd></div>
+        <div><dt>album</dt><dd>retardead</dd></div>
+        <div><dt>released</dt><dd data-scribble="circle">february 12, 2025</dd></div>
+        <div><dt>length</dt><dd>1:36</dd></div>
+        <div><dt>label</dt><dd>7855351 Records DK</dd></div>
+      </dl>
+    </section>
+
+    <section id="archive" data-effort="2">
+      <div class="sticky">
+        <div class="room" data-room="desk">
+          <img class="sharp" src="./img/chambre-bureau.jpg" alt="A teenage bedroom at night, a CRT TV switched on over the desk, an open notebook in front">
+          <img class="soft book" src="./img/chambre-bureau-flou.jpg" alt="">
+          <img class="soft tv" src="./img/chambre-bureau-flou.jpg" alt="">
+        </div>
+        <div class="room" data-room="tv" hidden>
+          <img class="sharp" src="./img/chambre-tele.jpg" alt="The CRT TV up close">
+        </div>
+        <h2 class="archive-title" data-write data-scribble="underline">archive</h2>
+        <p class="archive-hint" data-write>click a channel</p>
+      </div>
+    </section>
+
+    <section id="autres" data-effort="3">
+      <h2>other stuff</h2>
+      <p>his other releases. click to listen.</p>
+      <ul class="covers" id="covers"></ul>
+    </section>
+  </main>
+
+  <aside id="paroles" aria-live="off" hidden></aside>
+  <div id="player" hidden></div>
+
+  <div class="raw">
+    <img class="tear" src="./img/dechirure.jpg" alt="">
+    <footer id="footer">
+      <hr>
+      <h2>retardead</h2>
+      <p>Fan site, not official. Made by Jean.</p>
+      <h3>Links</h3>
+      <ul>
+        <li><a href="https://www.youtube.com/channel/UCkFqsdEXzVBV0lq025my1RQ">retardead - Topic on YouTube</a></li>
+        <li><a href="https://youtu.be/vaUPb5C8ExM">Loser on YouTube</a></li>
+        <li><a href="https://open.spotify.com/search/retardead">retardead on Spotify (search)</a></li>
+        <li><a href="https://soundcloud.com/search?q=retardead">retardead on SoundCloud (search)</a></li>
+        <li><a href="https://bandcamp.com/search?q=retardead">retardead on Bandcamp (search)</a></li>
+      </ul>
+      <h3>Other releases</h3>
+      <ul id="footer-tracks"></ul>
+      <h3>The rest</h3>
+      <ul>
+        <li><a href="https://jeanf.alwaysdata.net">Jean's portfolio</a></li>
+      </ul>
+      <p>Last modified: never finished.</p>
+    </footer>
+  </div>
+
+</body>
+</html>
